@@ -1,15 +1,22 @@
 # 1. Initialize the menu dictionary with items and prices
-
+menu = {
+    "espresso": 3.00,
+    "croissant": 3.50,
+    "muffin": 2.75,
+    "tea": 2.50
+ }
 
 # 2. Track the customer's total order
-
+total_bill = 0.0
+order = []
 
 # Prompt the customer for their order
 print("Welcome to the Coffee Shop!")
 print("What would you like to order?")
 
 # 3. Display the menu items and prices
-
+for item, price in menu.items():
+    print(f"{item.capitalize()}: ${price:.2f}")
 
 # Loop to take the customer's order
 while True:
