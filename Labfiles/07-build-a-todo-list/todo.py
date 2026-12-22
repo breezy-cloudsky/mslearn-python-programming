@@ -13,16 +13,19 @@ while True:
         print("\n--- Current Tasks ---")
 
         # Open the file in Read mode and read the tasks into a list
-
+        with open("tasks.txt", "r") as file:
+            tasks = file.readlines()
             
         # Display the tasks
-
+        for task in tasks:
+            print("- " + task.strip())
             
     elif choice == "2":
         new_task = input("\nWhat do you need to do? ")
 
         # Open the file in Append mode to add to the end of the list
-
+        with open("tasks.txt", "a") as file:
+            file.write(new_task + "\n")
             
         print("Task saved!")
         
