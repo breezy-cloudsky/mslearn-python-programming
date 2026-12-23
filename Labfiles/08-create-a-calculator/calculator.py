@@ -12,8 +12,10 @@ def divide(a, b):
     if b == 0:
         return None
     return a / b
+
 # Show the menu
 menu_options = ["add", "subtract", "multiply", "divide", "quit"]
+
 # Run the main program loop
 while True:
     print("\nWhat would you like to do?")
@@ -30,9 +32,10 @@ while True:
         print("Goodbye!")
         break
 
-     # Collect two numbers
+    # Collect two numbers
     a = float(input("First number:  "))
     b = float(input("Second number: "))
+
     # Perform the calculation
     if choice == "add":
         result = add(a, b)
